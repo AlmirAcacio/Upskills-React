@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Saira Stencil";
+}
+
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding:32px;
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0f4c5c;
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.titulo-table {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.5px;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.titulo-table h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f4c5c;
+  letter-spacing: 0.5px;
+}
+
+.titulo-table svg {
+  font-size: 28px;
+  color: #00b4d8;
+}
+
+table {
+  width: 100%;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1 px solid #cbd5e1;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(15, 76, 92, 0.08);
+}
+
+table thead {
+  background: #e0f2fe;
+}
+
+table th {
+  color: #0f4c5c;
+  text-align: center;
+  padding:16px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.6;
+  line-height: 1.5;
+}
+
+table td {
+  padding: 16px;
+  border-top: 1px solid #cbd5e1;
+  color: #334155;
+  text-align: center;
+  line-height: 1.5;
+}
+
+table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+table tbody tr:hover {
+  background: #F8FAFC;
+}
+
+table td:first-child {
+  font-weight: 600;
+  color: #0f4c5c;
+}

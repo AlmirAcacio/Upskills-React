@@ -1,0 +1,36 @@
+.total-pendencia {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px rgba(15,76,92, 0.08);
+    transition: all 0.2s ease;
+    letter-spacing: 0.5px;
+}
+
+.total-pendencia:hover {
+    background: #f8faBc;
+}
+
+h2 {
+    color:#0f4c5c;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+svg {
+    font-size: 24px;
+    color: #00b4d8;
+}
+
+p {
+    font-size: 32px;
+    font-weight: 700;
+    color: #00b4d8;
+}
